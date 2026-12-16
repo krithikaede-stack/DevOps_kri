@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sweet Crumbs - Homemade Bakery</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fffaf5;
+    color: #493126;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    box-shadow: 0 2px 10px #ddd;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #a64b2a;
+}
+
+nav a {
+    text-decoration: none;
+    color: #493126;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d2691e;
+}
+
+/* Hero */
+.hero {
+    height: 500px;
+    background: linear-gradient(#0006,#0006),
+    url("https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1600")
+    center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background: #a64b2a;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+/* About */
+.about {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+h2 {
+    color: #a64b2a;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* Products */
+.products {
+    padding: 60px 8%;
+    text-align: center;
+    background: #fff1e5;
+}
+
+.subtitle {
+    margin-bottom: 30px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #0001;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product-card h3 {
+    margin: 15px 0 10px;
+}
+
+.product-card p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.price {
+    color: #a64b2a;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+button {
+    background: #a64b2a;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #71351f;
+}
+
+/* Contact */
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 14px;
+    border: 1px solid #d8b9a6;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 120px;
+}
+
+/* Footer */
+footer {
+    background: #493126;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+    .product-container {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+    <div class="logo">🍰 Sweet Crumbs</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Home -->
+<section class="hero" id="home">
+    <div>
+        <h1>Freshly Baked With Love ❤️</h1>
+        <p>Enjoy delicious homemade cakes, cookies,<br>
+        breads and pastries made with love and care.</p>
+        <a href="#products" class="btn">Explore Products</a>
+    </div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+    <h2>About Our Bakery</h2>
+    <p>
+        Welcome to Sweet Crumbs! We make fresh and delicious
+        homemade bakery products using quality ingredients.
+        Every bite is filled with happiness and love.
+        Taste the freshness of homemade goodness!
+    </p>
+</section>
+
+<!-- Products -->
+<section class="products" id="products">
+    <h2>Our Delicious Products</h2>
+    <p class="subtitle">Taste the sweetness of homemade goodness</p>
+
+    <div class="product-container">
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600">
+            <h3>Chocolate Cake</h3>
+            <p>Rich and creamy chocolate cake.</p>
+            <div class="price">₹450</div>
+            <button onclick="orderProduct('Chocolate Cake')">Order Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600">
+            <h3>Homemade Cookies</h3>
+            <p>Crunchy and delicious cookies.</p>
+            <div class="price">₹150</div>
+            <button onclick="orderProduct('Homemade Cookies')">Order Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600">
+            <h3>Fresh Bread</h3>
+            <p>Soft and freshly baked bread.</p>
+            <div class="price">₹80</div>
+            <button onclick="orderProduct('Fresh Bread')">Order Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600">
+            <h3>Vanilla Cupcakes</h3>
+            <p>Soft cupcakes with creamy frosting.</p>
+            <div class="price">₹200</div>
+            <button onclick="orderProduct('Vanilla Cupcakes')">Order Now</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Have a sweet craving? Get in touch with us!</p>
+
+    <form onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Sweet Crumbs Homemade Bakery | Made with ❤️</p>
+</footer>
+
+<script>
+function orderProduct(product) {
+    alert("Thank you for choosing " + product +
+          "! Please contact us to confirm your order.");
+}
+
+function sendMessage(event) {
+    event.preventDefault();
+    alert("Thank you! Your message has been received.");
+    event.target.reset();
+}
+</script>
+
+</body>
+</html>
